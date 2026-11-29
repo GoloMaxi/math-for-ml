@@ -3,6 +3,7 @@ name = "math-for-ml"
 version = "0.1.0"
 dependencies = [
     "numpy==2.5.5",
+    "matplotlib==3.11.2",
 ]
 
 [project.optional-dependencies]
