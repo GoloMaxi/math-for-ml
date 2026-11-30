@@ -64,3 +64,14 @@ after normalization, the two metrics give the same ranking, apart from ties.
 
 The [nearest-neighbor notebook](02_neighbours.ipynb) includes the search code
 and a closer look at five queries: `king`, `phone`, `snow`, `table`, and `kitchen`.
+
+## 4. NumPy vs. FAISS
+
+I compared my NumPy search with FAISS `IndexFlatIP` on the same normalized vectors. For `king`, both methods returned the same ten neighbors in the same order, starting with `prince`, `queen`, and `son`.
+
+| Method | Median time per top-10 query |
+| --- | ---: |
+| NumPy (full sort with `argsort`) | 2.450 ms |
+| FAISS (`IndexFlatIP`, CPU) | 0.537 ms |
+
+I timed ten query words individually, with 20 repetitions per word and 200 measurements per method. The timings exclude data loading, normalization, and index construction. In this benchmark, FAISS was **4.57 times faster** than NumPy implementation.
