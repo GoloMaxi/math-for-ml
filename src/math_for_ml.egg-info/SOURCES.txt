@@ -1,0 +1,10 @@
+pyproject.toml
+src/math_for_ml.egg-info/PKG-INFO
+src/math_for_ml.egg-info/SOURCES.txt
+src/math_for_ml.egg-info/dependency_links.txt
+src/math_for_ml.egg-info/requires.txt
+src/math_for_ml.egg-info/top_level.txt
+src/mathml/lstsq.py
+src/mathml/vectors.py
+tests/test_lstsq.py
+tests/test_vectors.py
