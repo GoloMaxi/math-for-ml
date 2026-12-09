@@ -7,3 +7,8 @@ Requires-Dist: faiss-cpu==1.16.0
 Requires-Dist: scipy==1.18.1
 Requires-Dist: pytest==9.2.0
 Requires-Dist: ipykernel==7.4.0
+Requires-Dist: scikit-learn==1.9.1
+Requires-Dist: pandas==3.1.2
+Requires-Dist: networkx==3.7
+Requires-Dist: Pillow==13.0.0
+Requires-Dist: nbconvert==7.17.2
